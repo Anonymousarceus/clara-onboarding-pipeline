@@ -1,0 +1,499 @@
+{
+  "accounts": {
+    "acme_plumbing_services": {
+      "status": "onboarding_complete",
+      "created_at": "2026-03-03T11:49:29.720Z",
+      "demo_ran_at": "2026-03-03T14:05:07.468Z",
+      "onboarding_ran_at": "2026-03-03T14:06:25.771Z",
+      "total_changes": 12
+    },
+    "bright_spark_electrical": {
+      "status": "onboarding_complete",
+      "created_at": "2026-03-03T11:49:29.739Z",
+      "demo_ran_at": "2026-03-03T14:05:07.493Z",
+      "onboarding_ran_at": "2026-03-03T14:06:25.790Z",
+      "total_changes": 10
+    },
+    "coastal_property_management_group": {
+      "status": "onboarding_complete",
+      "created_at": "2026-03-03T11:49:29.751Z",
+      "demo_ran_at": "2026-03-03T14:05:07.507Z",
+      "onboarding_ran_at": "2026-03-03T14:06:25.825Z",
+      "total_changes": 11
+    },
+    "greenfield_lawn_care": {
+      "status": "onboarding_complete",
+      "created_at": "2026-03-03T11:49:29.759Z",
+      "demo_ran_at": "2026-03-03T14:05:07.525Z",
+      "onboarding_ran_at": "2026-03-03T14:06:25.839Z",
+      "total_changes": 8
+    },
+    "summit_hvac_solutions": {
+      "status": "onboarding_complete",
+      "created_at": "2026-03-03T11:49:29.769Z",
+      "demo_ran_at": "2026-03-03T14:05:07.539Z",
+      "onboarding_ran_at": "2026-03-03T14:06:25.852Z",
+      "total_changes": 11
+    }
+  },
+  "runs": [
+    {
+      "account_id": "acme_plumbing_services",
+      "pipeline": "demo",
+      "status": "success",
+      "timestamp": "2026-03-03T11:49:29.711Z",
+      "transcript": "acme_plumbing_services_demo.txt"
+    },
+    {
+      "account_id": "bright_spark_electrical",
+      "pipeline": "demo",
+      "status": "success",
+      "timestamp": "2026-03-03T11:49:29.739Z",
+      "transcript": "bright_spark_electrical_demo.txt"
+    },
+    {
+      "account_id": "coastal_property_management_group",
+      "pipeline": "demo",
+      "status": "success",
+      "timestamp": "2026-03-03T11:49:29.751Z",
+      "transcript": "coastal_property_management_demo.txt"
+    },
+    {
+      "account_id": "greenfield_lawn_care",
+      "pipeline": "demo",
+      "status": "success",
+      "timestamp": "2026-03-03T11:49:29.759Z",
+      "transcript": "greenfield_lawn_care_demo.txt"
+    },
+    {
+      "account_id": "summit_hvac_solutions",
+      "pipeline": "demo",
+      "status": "success",
+      "timestamp": "2026-03-03T11:49:29.769Z",
+      "transcript": "summit_hvac_solutions_demo.txt"
+    },
+    {
+      "account_id": "acme_plumbing_services",
+      "pipeline": "onboarding",
+      "status": "success",
+      "timestamp": "2026-03-03T11:50:07.361Z",
+      "transcript": "acme_plumbing_services_onboarding.txt",
+      "changes": 11
+    },
+    {
+      "account_id": "bright_spark_electrical",
+      "pipeline": "onboarding",
+      "status": "success",
+      "timestamp": "2026-03-03T11:50:07.373Z",
+      "transcript": "bright_spark_electrical_onboarding.txt",
+      "changes": 9
+    },
+    {
+      "account_id": "coastal_property_management_group",
+      "pipeline": "onboarding",
+      "status": "success",
+      "timestamp": "2026-03-03T11:50:07.384Z",
+      "transcript": "coastal_property_management_onboarding.txt",
+      "changes": 10
+    },
+    {
+      "account_id": "greenfield_lawn_care",
+      "pipeline": "onboarding",
+      "status": "success",
+      "timestamp": "2026-03-03T11:50:07.394Z",
+      "transcript": "greenfield_lawn_care_onboarding.txt",
+      "changes": 8
+    },
+    {
+      "account_id": "summit_hvac_solutions",
+      "pipeline": "onboarding",
+      "status": "success",
+      "timestamp": "2026-03-03T11:50:07.402Z",
+      "transcript": "summit_hvac_solutions_onboarding.txt",
+      "changes": 10
+    },
+    {
+      "account_id": "acme_plumbing_services",
+      "pipeline": "demo",
+      "status": "success",
+      "timestamp": "2026-03-03T13:37:16.793Z",
+      "transcript": "acme_plumbing_services_demo.txt"
+    },
+    {
+      "account_id": "acme_plumbing_services",
+      "pipeline": "demo",
+      "status": "success",
+      "timestamp": "2026-03-03T13:45:26.183Z",
+      "transcript": "acme_plumbing_services_demo.txt"
+    },
+    {
+      "account_id": "bright_spark_electrical",
+      "pipeline": "demo",
+      "status": "success",
+      "timestamp": "2026-03-03T13:45:26.201Z",
+      "transcript": "bright_spark_electrical_demo.txt"
+    },
+    {
+      "account_id": "coastal_property_management_group",
+      "pipeline": "demo",
+      "status": "success",
+      "timestamp": "2026-03-03T13:45:26.211Z",
+      "transcript": "coastal_property_management_demo.txt"
+    },
+    {
+      "account_id": "greenfield_lawn_care",
+      "pipeline": "demo",
+      "status": "success",
+      "timestamp": "2026-03-03T13:45:26.221Z",
+      "transcript": "greenfield_lawn_care_demo.txt"
+    },
+    {
+      "account_id": "summit_hvac_solutions",
+      "pipeline": "demo",
+      "status": "success",
+      "timestamp": "2026-03-03T13:45:26.227Z",
+      "transcript": "summit_hvac_solutions_demo.txt"
+    },
+    {
+      "account_id": "acme_plumbing_services",
+      "pipeline": "onboarding",
+      "status": "success",
+      "timestamp": "2026-03-03T13:45:35.109Z",
+      "transcript": "acme_plumbing_services_onboarding.txt",
+      "changes": 11
+    },
+    {
+      "account_id": "bright_spark_electrical",
+      "pipeline": "onboarding",
+      "status": "success",
+      "timestamp": "2026-03-03T13:45:35.121Z",
+      "transcript": "bright_spark_electrical_onboarding.txt",
+      "changes": 10
+    },
+    {
+      "account_id": "coastal_property_management_group",
+      "pipeline": "onboarding",
+      "status": "success",
+      "timestamp": "2026-03-03T13:45:35.132Z",
+      "transcript": "coastal_property_management_onboarding.txt",
+      "changes": 11
+    },
+    {
+      "account_id": "greenfield_lawn_care",
+      "pipeline": "onboarding",
+      "status": "success",
+      "timestamp": "2026-03-03T13:45:35.140Z",
+      "transcript": "greenfield_lawn_care_onboarding.txt",
+      "changes": 8
+    },
+    {
+      "account_id": "summit_hvac_solutions",
+      "pipeline": "onboarding",
+      "status": "success",
+      "timestamp": "2026-03-03T13:45:35.148Z",
+      "transcript": "summit_hvac_solutions_onboarding.txt",
+      "changes": 12
+    },
+    {
+      "account_id": "acme_plumbing_services",
+      "pipeline": "demo",
+      "status": "success",
+      "timestamp": "2026-03-03T13:47:53.766Z",
+      "transcript": "acme_plumbing_services_demo.txt"
+    },
+    {
+      "account_id": "bright_spark_electrical",
+      "pipeline": "demo",
+      "status": "success",
+      "timestamp": "2026-03-03T13:47:53.775Z",
+      "transcript": "bright_spark_electrical_demo.txt"
+    },
+    {
+      "account_id": "coastal_property_management_group",
+      "pipeline": "demo",
+      "status": "success",
+      "timestamp": "2026-03-03T13:47:53.785Z",
+      "transcript": "coastal_property_management_demo.txt"
+    },
+    {
+      "account_id": "greenfield_lawn_care",
+      "pipeline": "demo",
+      "status": "success",
+      "timestamp": "2026-03-03T13:47:53.793Z",
+      "transcript": "greenfield_lawn_care_demo.txt"
+    },
+    {
+      "account_id": "summit_hvac_solutions",
+      "pipeline": "demo",
+      "status": "success",
+      "timestamp": "2026-03-03T13:47:53.798Z",
+      "transcript": "summit_hvac_solutions_demo.txt"
+    },
+    {
+      "account_id": "acme_plumbing_services",
+      "pipeline": "onboarding",
+      "status": "success",
+      "timestamp": "2026-03-03T13:47:53.919Z",
+      "transcript": "acme_plumbing_services_onboarding.txt",
+      "changes": 13
+    },
+    {
+      "account_id": "bright_spark_electrical",
+      "pipeline": "onboarding",
+      "status": "success",
+      "timestamp": "2026-03-03T13:47:53.939Z",
+      "transcript": "bright_spark_electrical_onboarding.txt",
+      "changes": 10
+    },
+    {
+      "account_id": "coastal_property_management_group",
+      "pipeline": "onboarding",
+      "status": "success",
+      "timestamp": "2026-03-03T13:47:53.949Z",
+      "transcript": "coastal_property_management_onboarding.txt",
+      "changes": 11
+    },
+    {
+      "account_id": "greenfield_lawn_care",
+      "pipeline": "onboarding",
+      "status": "success",
+      "timestamp": "2026-03-03T13:47:53.957Z",
+      "transcript": "greenfield_lawn_care_onboarding.txt",
+      "changes": 8
+    },
+    {
+      "account_id": "summit_hvac_solutions",
+      "pipeline": "onboarding",
+      "status": "success",
+      "timestamp": "2026-03-03T13:47:53.964Z",
+      "transcript": "summit_hvac_solutions_onboarding.txt",
+      "changes": 12
+    },
+    {
+      "account_id": "acme_plumbing_services",
+      "pipeline": "demo",
+      "status": "success",
+      "timestamp": "2026-03-03T13:51:20.325Z",
+      "transcript": "acme_plumbing_services_demo.txt"
+    },
+    {
+      "account_id": "bright_spark_electrical",
+      "pipeline": "demo",
+      "status": "success",
+      "timestamp": "2026-03-03T13:51:20.337Z",
+      "transcript": "bright_spark_electrical_demo.txt"
+    },
+    {
+      "account_id": "coastal_property_management_group",
+      "pipeline": "demo",
+      "status": "success",
+      "timestamp": "2026-03-03T13:51:20.347Z",
+      "transcript": "coastal_property_management_demo.txt"
+    },
+    {
+      "account_id": "greenfield_lawn_care",
+      "pipeline": "demo",
+      "status": "success",
+      "timestamp": "2026-03-03T13:51:20.356Z",
+      "transcript": "greenfield_lawn_care_demo.txt"
+    },
+    {
+      "account_id": "summit_hvac_solutions",
+      "pipeline": "demo",
+      "status": "success",
+      "timestamp": "2026-03-03T13:51:20.366Z",
+      "transcript": "summit_hvac_solutions_demo.txt"
+    },
+    {
+      "account_id": "acme_plumbing_services",
+      "pipeline": "onboarding",
+      "status": "success",
+      "timestamp": "2026-03-03T13:51:20.520Z",
+      "transcript": "acme_plumbing_services_onboarding.txt",
+      "changes": 12
+    },
+    {
+      "account_id": "bright_spark_electrical",
+      "pipeline": "onboarding",
+      "status": "success",
+      "timestamp": "2026-03-03T13:51:20.533Z",
+      "transcript": "bright_spark_electrical_onboarding.txt",
+      "changes": 10
+    },
+    {
+      "account_id": "coastal_property_management_group",
+      "pipeline": "onboarding",
+      "status": "success",
+      "timestamp": "2026-03-03T13:51:20.543Z",
+      "transcript": "coastal_property_management_onboarding.txt",
+      "changes": 11
+    },
+    {
+      "account_id": "greenfield_lawn_care",
+      "pipeline": "onboarding",
+      "status": "success",
+      "timestamp": "2026-03-03T13:51:20.551Z",
+      "transcript": "greenfield_lawn_care_onboarding.txt",
+      "changes": 8
+    },
+    {
+      "account_id": "summit_hvac_solutions",
+      "pipeline": "onboarding",
+      "status": "success",
+      "timestamp": "2026-03-03T13:51:20.561Z",
+      "transcript": "summit_hvac_solutions_onboarding.txt",
+      "changes": 11
+    },
+    {
+      "account_id": "acme_plumbing_services",
+      "pipeline": "demo",
+      "status": "success",
+      "timestamp": "2026-03-03T13:56:06.108Z",
+      "transcript": "acme_plumbing_services_demo.txt"
+    },
+    {
+      "account_id": "bright_spark_electrical",
+      "pipeline": "demo",
+      "status": "success",
+      "timestamp": "2026-03-03T13:56:06.133Z",
+      "transcript": "bright_spark_electrical_demo.txt"
+    },
+    {
+      "account_id": "coastal_property_management_group",
+      "pipeline": "demo",
+      "status": "success",
+      "timestamp": "2026-03-03T13:56:06.149Z",
+      "transcript": "coastal_property_management_demo.txt"
+    },
+    {
+      "account_id": "greenfield_lawn_care",
+      "pipeline": "demo",
+      "status": "success",
+      "timestamp": "2026-03-03T13:56:06.165Z",
+      "transcript": "greenfield_lawn_care_demo.txt"
+    },
+    {
+      "account_id": "summit_hvac_solutions",
+      "pipeline": "demo",
+      "status": "success",
+      "timestamp": "2026-03-03T13:56:06.185Z",
+      "transcript": "summit_hvac_solutions_demo.txt"
+    },
+    {
+      "account_id": "acme_plumbing_services",
+      "pipeline": "onboarding",
+      "status": "success",
+      "timestamp": "2026-03-03T13:56:14.135Z",
+      "transcript": "acme_plumbing_services_onboarding.txt",
+      "changes": 12
+    },
+    {
+      "account_id": "bright_spark_electrical",
+      "pipeline": "onboarding",
+      "status": "success",
+      "timestamp": "2026-03-03T13:56:14.153Z",
+      "transcript": "bright_spark_electrical_onboarding.txt",
+      "changes": 10
+    },
+    {
+      "account_id": "coastal_property_management_group",
+      "pipeline": "onboarding",
+      "status": "success",
+      "timestamp": "2026-03-03T13:56:14.191Z",
+      "transcript": "coastal_property_management_onboarding.txt",
+      "changes": 11
+    },
+    {
+      "account_id": "greenfield_lawn_care",
+      "pipeline": "onboarding",
+      "status": "success",
+      "timestamp": "2026-03-03T13:56:14.200Z",
+      "transcript": "greenfield_lawn_care_onboarding.txt",
+      "changes": 8
+    },
+    {
+      "account_id": "summit_hvac_solutions",
+      "pipeline": "onboarding",
+      "status": "success",
+      "timestamp": "2026-03-03T13:56:14.212Z",
+      "transcript": "summit_hvac_solutions_onboarding.txt",
+      "changes": 11
+    },
+    {
+      "account_id": "acme_plumbing_services",
+      "pipeline": "demo",
+      "status": "success",
+      "timestamp": "2026-03-03T14:05:07.468Z",
+      "transcript": "acme_plumbing_services_demo.txt"
+    },
+    {
+      "account_id": "bright_spark_electrical",
+      "pipeline": "demo",
+      "status": "success",
+      "timestamp": "2026-03-03T14:05:07.493Z",
+      "transcript": "bright_spark_electrical_demo.txt"
+    },
+    {
+      "account_id": "coastal_property_management_group",
+      "pipeline": "demo",
+      "status": "success",
+      "timestamp": "2026-03-03T14:05:07.507Z",
+      "transcript": "coastal_property_management_demo.txt"
+    },
+    {
+      "account_id": "greenfield_lawn_care",
+      "pipeline": "demo",
+      "status": "success",
+      "timestamp": "2026-03-03T14:05:07.525Z",
+      "transcript": "greenfield_lawn_care_demo.txt"
+    },
+    {
+      "account_id": "summit_hvac_solutions",
+      "pipeline": "demo",
+      "status": "success",
+      "timestamp": "2026-03-03T14:05:07.539Z",
+      "transcript": "summit_hvac_solutions_demo.txt"
+    },
+    {
+      "account_id": "acme_plumbing_services",
+      "pipeline": "onboarding",
+      "status": "success",
+      "timestamp": "2026-03-03T14:06:25.771Z",
+      "transcript": "acme_plumbing_services_onboarding.txt",
+      "changes": 12
+    },
+    {
+      "account_id": "bright_spark_electrical",
+      "pipeline": "onboarding",
+      "status": "success",
+      "timestamp": "2026-03-03T14:06:25.790Z",
+      "transcript": "bright_spark_electrical_onboarding.txt",
+      "changes": 10
+    },
+    {
+      "account_id": "coastal_property_management_group",
+      "pipeline": "onboarding",
+      "status": "success",
+      "timestamp": "2026-03-03T14:06:25.825Z",
+      "transcript": "coastal_property_management_onboarding.txt",
+      "changes": 11
+    },
+    {
+      "account_id": "greenfield_lawn_care",
+      "pipeline": "onboarding",
+      "status": "success",
+      "timestamp": "2026-03-03T14:06:25.839Z",
+      "transcript": "greenfield_lawn_care_onboarding.txt",
+      "changes": 8
+    },
+    {
+      "account_id": "summit_hvac_solutions",
+      "pipeline": "onboarding",
+      "status": "success",
+      "timestamp": "2026-03-03T14:06:25.852Z",
+      "transcript": "summit_hvac_solutions_onboarding.txt",
+      "changes": 11
+    }
+  ],
+  "updated_at": "2026-03-03T14:06:41.043Z"
+}

@@ -1,0 +1,41 @@
+Agent: Hi! Thanks for taking the time today. Tell me about your business.
+
+Client: We are Summit HVAC Solutions. We do heating, ventilation, and air conditioning for residential and small commercial buildings in the Denver, Colorado area.
+
+Agent: Summit HVAC Solutions, Denver area. What's your office address?
+
+Client: 1450 Market Street, Suite 200, Denver, CO 80202.
+
+Agent: And your hours of operation?
+
+Client: Monday through Friday, 8 AM to 5 PM Mountain Time. We also have weekend availability for emergencies only.
+
+Agent: Got it. What services do you provide?
+
+Client: AC installation and repair, furnace installation and repair, heat pump systems, ductwork installation and cleaning, air quality testing, thermostat installation including smart thermostats, refrigerant recharge, and seasonal tune-ups for both heating and cooling.
+
+Agent: Good list. What qualifies as an emergency?
+
+Client: No heat when it's below freezing outside, total AC failure when it's above 95 degrees, gas smell from the furnace, carbon monoxide detector going off, refrigerant leak, or any HVAC-related flooding like a clogged condensate line overflowing.
+
+Agent: Those are clear triggers. After-hours emergency handling?
+
+Client: Collect their name, phone, and address immediately. Then call our emergency dispatch line at 303-555-0188. Give it 30 seconds. If no answer, try again. If still nothing, tell the caller we've logged everything and a technician will reach out within 45 minutes. If they smell gas, tell them to leave the house and call the gas company.
+
+Agent: 30 seconds, 1 retry, 45-minute callback promise, plus gas safety advice. Non-emergency after hours?
+
+Client: Take a message — name, phone, brief description. Next business day callback.
+
+Agent: Business hours routing?
+
+Client: Try to connect to our front desk at 303-555-0100. If no one picks up in 25 seconds, take the message and tell them we'll call back within an hour.
+
+Agent: Any software or constraints?
+
+Client: We use Housecall Pro for scheduling and dispatching. No integration needed yet. Important: never tell a caller what the repair will cost. We always do a diagnosis first. Also, we are EPA-certified, so if anyone asks about refrigerant handling, assure them we follow all EPA regulations.
+
+Agent: Anything else?
+
+Client: That's it for now. Thanks for being thorough.
+
+Agent: Appreciate your time! We'll get this set up.

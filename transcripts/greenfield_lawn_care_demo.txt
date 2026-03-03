@@ -1,0 +1,41 @@
+Agent: Hi there! Thanks for meeting with us today. Tell me about your company.
+
+Client: We are Greenfield Lawn Care. We're a lawn maintenance and landscaping company serving the Atlanta, Georgia metro area. Been in business about 8 years now.
+
+Agent: Great, Greenfield Lawn Care in Atlanta. What's your office location?
+
+Client: We work out of 2200 Peachtree Road NW, Suite 300, Atlanta, GA 30309.
+
+Agent: And your business hours?
+
+Client: Monday through Saturday, 8 AM to 6 PM Eastern Time. We're closed on Sundays.
+
+Agent: Monday through Saturday, 8 to 6 Eastern. What services do you provide?
+
+Client: Lawn mowing, hedge trimming, leaf removal, mulching, sod installation, irrigation system installation and repair, tree trimming, and seasonal cleanup. We also do landscape design for new builds and renovations.
+
+Agent: Comprehensive list. What would you consider an emergency call?
+
+Client: Honestly, we don't really have traditional emergencies like a plumber would. But I'd say a broken irrigation line that's flooding a yard, a large tree branch that fell and is blocking a driveway or damaging a structure, or any situation where there's property damage happening right now — those would be urgent.
+
+Agent: Makes sense. What should happen with an urgent call after hours?
+
+Client: If it sounds urgent — like active flooding from irrigation or a fallen tree — collect their name, number, and address. Then try to reach me directly, my cell is 404-555-0333. If I don't answer in 25 seconds, try once more. If I still don't answer, let them know I'll call back first thing in the morning, and if there's active water damage, suggest they shut off their main water valve.
+
+Agent: Good practical advice there. 25 seconds, 1 retry, then practical guidance. Non-emergency after hours?
+
+Client: Take a message with their name, number, and what service they need. Say we'll follow up within one business day.
+
+Agent: During business hours?
+
+Client: Transfer to our office phone at 404-555-0300. If no answer after 20 seconds, just take a message and tell them we'll call back within a couple hours.
+
+Agent: Any tools or systems?
+
+Client: We use Jobber for scheduling and invoicing. No integration needed for now. Also, never commit to a specific price over the phone — always say an estimator will come out for a free quote.
+
+Agent: Anything else?
+
+Client: I think we're good for now. Thanks!
+
+Agent: Thanks for the information!

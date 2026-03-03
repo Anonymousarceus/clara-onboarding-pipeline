@@ -1,0 +1,47 @@
+{
+  "name": "onboarding_to_v2",
+  "description": "Pipeline B — Apply onboarding transcript updates to an existing v1 memo, producing v2 outputs and a changelog.",
+  "steps": [
+    {
+      "step": 1,
+      "action": "load_v1_memo",
+      "description": "Load the existing v1 Account Memo from outputs/accounts/<account_id>/v1/account_memo.json."
+    },
+    {
+      "step": 2,
+      "action": "read_onboarding_transcript",
+      "description": "Read and normalise the onboarding transcript."
+    },
+    {
+      "step": 3,
+      "action": "extract_fields",
+      "description": "Extract structured fields from the onboarding transcript using rule-based extraction."
+    },
+    {
+      "step": 4,
+      "action": "apply_patch",
+      "description": "Compare v1 memo with newly extracted fields, updating only changed or enriched fields."
+    },
+    {
+      "step": 5,
+      "action": "generate_agent_spec",
+      "description": "Build an updated Retell Agent Spec JSON (v2) from the patched memo."
+    },
+    {
+      "step": 6,
+      "action": "generate_changelog",
+      "description": "Diff v1 and v2 memos to produce a changelog JSON with field, old_value, new_value, and reason."
+    },
+    {
+      "step": 7,
+      "action": "persist",
+      "description": "Write v2 memo, v2 agent spec, and changelog to their respective directories."
+    }
+  ],
+  "entry_point": "scripts/runOnboardingPipeline.js",
+  "input": "transcripts/<onboarding_transcript>.txt",
+  "output_dir": [
+    "outputs/accounts/<account_id>/v2/",
+    "changelog/<account_id>.json"
+  ]
+}

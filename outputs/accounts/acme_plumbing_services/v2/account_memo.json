@@ -1,0 +1,99 @@
+{
+  "account_id": "acme_plumbing_services",
+  "company_name": "Acme Plumbing Services",
+  "business_hours": {
+    "days": [
+      "monday",
+      "tuesday",
+      "wednesday",
+      "thursday",
+      "friday",
+      "saturday"
+    ],
+    "start": "8AM",
+    "end": "5PM",
+    "timezone": "CENTRAL"
+  },
+  "office_address": "4521 Commerce Street, Dallas, TX 75201",
+  "services_supported": [
+    "residential",
+    "commercial plumbing - everything from drain cleaning",
+    "water heater installation",
+    "repair",
+    "sewer line work",
+    "leak detection",
+    "pipe repair",
+    "kitchen remodeling",
+    "24/7 emergency plumbing services",
+    "have an after-hours emergency line",
+    "Plumbing",
+    "Hvac",
+    "Heating",
+    "Cooling",
+    "Air Conditioning",
+    "Water Heater",
+    "Sewer"
+  ],
+  "emergency_definition": [
+    "a burst pipe",
+    "major flooding",
+    "gas leak",
+    "sewer backup",
+    "no hot water in winter",
+    "water heater leaking",
+    "too",
+    "Burst Pipe",
+    "Flooding",
+    "No Hot Water",
+    "Carbon Monoxide",
+    "Standing Water"
+  ],
+  "emergency_routing_rules": [
+    "try to transfer them to our on-call technician at 214-555-0199.",
+    "The on-call number rotates weekly, but we'll update that.",
+    "Now, for the on-call transfer - we had 214-555-0199, 30 seconds timeout and 1 retry.",
+    "Client: Actually the on-call number changed to 214-555-0250.",
+    "Client: I think we need to confirm our after-hours on-call rotation schedule."
+  ],
+  "non_emergency_routing_rules": [
+    "What about non-emergency calls that come in after hours?",
+    "Client: For non-emergencies after hours, just take a message.",
+    "Client: If it's an emergency after hours, we want the agent to collect the caller's name, phone number, and address right away.",
+    "Collect their name, phone number, and a brief description of the issue.",
+    "Let them know someone will call them back the next business day.",
+    "Client: During business hours, we want the agent to greet the caller, figure out what they need, collect their name and number, and then try to transfer to our front desk at 214-555-0100.",
+    "If the front desk doesn't answer after 30 seconds, take a message and let the caller know we'll call back within the hour.",
+    "What about the non-emergency after-hours flow?",
+    "Just take a message, collect info, and confirm next business day follow-up.",
+    "Agent: During business hours - we were transferring to the front desk.",
+    "Client: Yes, but we also hired a new office manager, Sarah, who handles scheduling.",
+    "If the front desk doesn't pick up, the fallback should mention that Sarah or another team member will return the call."
+  ],
+  "call_transfer_rules": {
+    "timeout_seconds": 45,
+    "retry_attempts": 1,
+    "failure_message": "I apologize for the inconvenience. I've logged your emergency and a technician will contact you within 10 minutes. If you don't hear back, please call us again.",
+    "transfer_number": "214-555-0100",
+    "on_call_number": "214-555-0250"
+  },
+  "integration_constraints": [
+    "Client: We use ServiceTitan for dispatching and scheduling.",
+    "Eventually we'd love to have the system create jobs directly in ServiceTitan, but for now, just make sure nothing conflicts with it.",
+    "Agent: Noted - ServiceTitan integration down the road, no pricing info shared.",
+    "Also, we must not share any pricing information with callers - they should always be told that a team member will provide a quote.",
+    "Now, about integrations - we noted ServiceTitan.",
+    "Also, we signed up for Housecall Pro as a backup dispatching system.",
+    "Agent: Noted - Google Calendar and Housecall Pro as future integrations.",
+    "Client: We just started using Google Calendar for the technicians' schedules."
+  ],
+  "after_hours_flow_summary": "What about the non-emergency after-hours flow? Any changes there? Client: That's fine as is. Just take a message, collect info, and confirm next business day follow-up. Client: I think we need to confirm our after-hours on-call rotation schedule. We haven't finalized that process yet. So that's still TBD. Also, we're not sure yet whether we want the agent to try to book appointments directly or just collect information for callbacks.",
+  "office_hours_flow_summary": "Agent: During business hours - we were transferring to the front desk. Still correct? Client: Yes, but we also hired a new office manager, Sarah, who handles scheduling. If the front desk doesn't pick up, the fallback should mention that Sarah or another team member will return the call.",
+  "questions_or_unknowns": [
+    "we need to confirm our after-hours on-call rotation schedule.",
+    "haven't finalized that process yet.",
+    "TBD.",
+    "not sure yet whether we want the agent to try to book appointments directly or just collect information for callbacks.",
+    "Office address not provided."
+  ],
+  "notes": "Oh, and we offer 24/7 emergency plumbing services. | one more thing - we're thinking about adding HVAC services in the next quarter, but that's not confirmed yet."
+}

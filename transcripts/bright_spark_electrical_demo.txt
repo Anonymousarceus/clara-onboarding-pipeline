@@ -1,0 +1,41 @@
+Agent: Thanks for jumping on a call with us! I'd love to learn about your business so we can set up the right answering solution. Can you start by telling me about your company?
+
+Client: Sure thing. We are Bright Spark Electrical. We're an electrical contracting company based in Phoenix, Arizona. We serve the greater Phoenix metro area — residential and commercial.
+
+Agent: Great, Bright Spark Electrical in Phoenix. What's your office address?
+
+Client: Our main shop is at 8901 East McDowell Road, Scottsdale, AZ 85257.
+
+Agent: Got it. And what are your regular business hours?
+
+Client: We're open Monday through Friday, 7 AM to 4 PM, Mountain Time. We don't work weekends unless it's an emergency call.
+
+Agent: 7 AM to 4 PM Mountain, Monday through Friday. What services does Bright Spark offer?
+
+Client: We do a wide range — panel upgrades, circuit breaker replacement, whole-house rewiring, EV charger installation, lighting installation, outlet and switch work, ceiling fan installation, and we also handle commercial tenant improvements for electrical. We do generator installation too.
+
+Agent: That's a solid list. Now, what would you consider an emergency that should be handled after hours?
+
+Client: Emergencies for us would be things like a total power outage at someone's home, sparking outlets or wiring, burning smell from electrical panels, exposed live wires, or any situation where there's an immediate fire hazard or safety risk.
+
+Agent: Makes sense. And what should happen when an emergency call comes in after hours?
+
+Client: After hours, if it's an emergency, we want the agent to collect the caller's name, callback number, and address. Then try to reach our on-call electrician. The on-call number is 480-555-0199. If they don't pick up within 20 seconds, try one more time. If still no answer, tell the caller we've logged their emergency and someone will call back within 30 minutes.
+
+Agent: Got it — 20 second timeout, 1 retry, then reassurance about a 30-minute callback. What about non-emergency calls after hours?
+
+Client: Just take a message. Get their name, number, and what they need. Let them know we'll call back the next business day.
+
+Agent: And during business hours, what's the call routing?
+
+Client: During business hours, after the greeting and finding out what they need, try to transfer to our office line at 480-555-0100. If nobody picks up after 20 seconds, take a message and tell them we'll return the call within two hours.
+
+Agent: Any systems we need to be aware of? Software, integrations, constraints?
+
+Client: We use FieldEdge for our dispatching and customer management. Don't worry about integrating with it right now, but keep it in mind for later. Also, never give estimates or pricing over the phone — always tell callers that a technician will provide an on-site estimate.
+
+Agent: Understood. Anything else we should know?
+
+Client: Not right now. I think that covers everything for the demo.
+
+Agent: Perfect, thanks for all the details!

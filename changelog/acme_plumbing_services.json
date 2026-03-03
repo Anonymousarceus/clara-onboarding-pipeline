@@ -1,0 +1,193 @@
+{
+  "account_id": "acme_plumbing_services",
+  "generated_at": "2026-03-03T14:06:25.763Z",
+  "from_version": "v1",
+  "to_version": "v2",
+  "total_changes": 12,
+  "changes": [
+    {
+      "field": "business_hours.days",
+      "old_value": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "new_value": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday",
+        "saturday"
+      ],
+      "reason": "Agent: First, let me confirm your business hours"
+    },
+    {
+      "field": "services_supported",
+      "old_value": [
+        "residential",
+        "commercial plumbing - everything from drain cleaning",
+        "water heater installation",
+        "repair",
+        "sewer line work",
+        "leak detection",
+        "pipe repair",
+        "kitchen remodeling",
+        "24/7 emergency plumbing services",
+        "have an after-hours emergency line"
+      ],
+      "new_value": [
+        "residential",
+        "commercial plumbing - everything from drain cleaning",
+        "water heater installation",
+        "repair",
+        "sewer line work",
+        "leak detection",
+        "pipe repair",
+        "kitchen remodeling",
+        "24/7 emergency plumbing services",
+        "have an after-hours emergency line",
+        "Plumbing",
+        "Hvac",
+        "Heating",
+        "Cooling",
+        "Air Conditioning",
+        "Water Heater",
+        "Sewer"
+      ],
+      "reason": "This is the onboarding session for Acme Plumbing Services"
+    },
+    {
+      "field": "emergency_definition",
+      "old_value": [
+        "a burst pipe",
+        "major flooding",
+        "gas leak",
+        "sewer backup",
+        "no hot water in winter",
+        "water heater leaking"
+      ],
+      "new_value": [
+        "a burst pipe",
+        "major flooding",
+        "gas leak",
+        "sewer backup",
+        "no hot water in winter",
+        "water heater leaking",
+        "too",
+        "Burst Pipe",
+        "Flooding",
+        "No Hot Water",
+        "Carbon Monoxide",
+        "Standing Water"
+      ],
+      "reason": "Now, about the emergency definitions — we had burst pipe, flooding, gas leak, sewer backup, no hot water, and water heater leaking"
+    },
+    {
+      "field": "emergency_routing_rules",
+      "old_value": [
+        "try to transfer them to our on-call technician at 214-555-0199.",
+        "The on-call number rotates weekly, but we'll update that."
+      ],
+      "new_value": [
+        "try to transfer them to our on-call technician at 214-555-0199.",
+        "The on-call number rotates weekly, but we'll update that.",
+        "Now, for the on-call transfer - we had 214-555-0199, 30 seconds timeout and 1 retry.",
+        "Client: Actually the on-call number changed to 214-555-0250.",
+        "Client: I think we need to confirm our after-hours on-call rotation schedule."
+      ],
+      "reason": "Now, about the emergency definitions — we had burst pipe, flooding, gas leak, sewer backup, no hot water, and water heater leaking"
+    },
+    {
+      "field": "non_emergency_routing_rules",
+      "old_value": [
+        "What about non-emergency calls that come in after hours?",
+        "Client: For non-emergencies after hours, just take a message.",
+        "Client: If it's an emergency after hours, we want the agent to collect the caller's name, phone number, and address right away.",
+        "Collect their name, phone number, and a brief description of the issue.",
+        "Let them know someone will call them back the next business day.",
+        "Client: During business hours, we want the agent to greet the caller, figure out what they need, collect their name and number, and then try to transfer to our front desk at 214-555-0100.",
+        "If the front desk doesn't answer after 30 seconds, take a message and let the caller know we'll call back within the hour."
+      ],
+      "new_value": [
+        "What about non-emergency calls that come in after hours?",
+        "Client: For non-emergencies after hours, just take a message.",
+        "Client: If it's an emergency after hours, we want the agent to collect the caller's name, phone number, and address right away.",
+        "Collect their name, phone number, and a brief description of the issue.",
+        "Let them know someone will call them back the next business day.",
+        "Client: During business hours, we want the agent to greet the caller, figure out what they need, collect their name and number, and then try to transfer to our front desk at 214-555-0100.",
+        "If the front desk doesn't answer after 30 seconds, take a message and let the caller know we'll call back within the hour.",
+        "What about the non-emergency after-hours flow?",
+        "Just take a message, collect info, and confirm next business day follow-up.",
+        "Agent: During business hours - we were transferring to the front desk.",
+        "Client: Yes, but we also hired a new office manager, Sarah, who handles scheduling.",
+        "If the front desk doesn't pick up, the fallback should mention that Sarah or another team member will return the call."
+      ],
+      "reason": "What about the non-emergency after-hours flow"
+    },
+    {
+      "field": "call_transfer_rules.timeout_seconds",
+      "old_value": 30,
+      "new_value": 45,
+      "reason": "Now, for the on-call transfer — we had 214-555-0199, 30 seconds timeout and 1 retry"
+    },
+    {
+      "field": "call_transfer_rules.failure_message",
+      "old_value": "we'll call back within the hour",
+      "new_value": "I apologize for the inconvenience. I've logged your emergency and a technician will contact you within 10 minutes. If you don't hear back, please call us again.",
+      "reason": "Now, for the on-call transfer — we had 214-555-0199, 30 seconds timeout and 1 retry"
+    },
+    {
+      "field": "call_transfer_rules.on_call_number",
+      "old_value": "214-555-0199",
+      "new_value": "214-555-0250",
+      "reason": "Client: Actually the on-call number changed to 214-555-0250"
+    },
+    {
+      "field": "integration_constraints",
+      "old_value": [
+        "Client: We use ServiceTitan for dispatching and scheduling.",
+        "Eventually we'd love to have the system create jobs directly in ServiceTitan, but for now, just make sure nothing conflicts with it.",
+        "Agent: Noted - ServiceTitan integration down the road, no pricing info shared.",
+        "Also, we must not share any pricing information with callers - they should always be told that a team member will provide a quote."
+      ],
+      "new_value": [
+        "Client: We use ServiceTitan for dispatching and scheduling.",
+        "Eventually we'd love to have the system create jobs directly in ServiceTitan, but for now, just make sure nothing conflicts with it.",
+        "Agent: Noted - ServiceTitan integration down the road, no pricing info shared.",
+        "Also, we must not share any pricing information with callers - they should always be told that a team member will provide a quote.",
+        "Now, about integrations - we noted ServiceTitan.",
+        "Also, we signed up for Housecall Pro as a backup dispatching system.",
+        "Agent: Noted - Google Calendar and Housecall Pro as future integrations.",
+        "Client: We just started using Google Calendar for the technicians' schedules."
+      ],
+      "reason": "Now, about integrations — we noted ServiceTitan"
+    },
+    {
+      "field": "after_hours_flow_summary",
+      "old_value": "But like I said, we do have an after-hours emergency line. Agent: Got it. Monday through Friday, 8 AM to 5 PM Central. Now, can you walk me through what you'd consider an emergency? And when someone calls in with one of those emergencies after hours, what should happen? Client: If it's an emergency after hours, we want the agent to collect the caller's name, phone number, and address right away. Then try to transfer them to our on-call technician at 214-555-0199. The on-call number rotates weekl",
+      "new_value": "What about the non-emergency after-hours flow? Any changes there? Client: That's fine as is. Just take a message, collect info, and confirm next business day follow-up. Client: I think we need to confirm our after-hours on-call rotation schedule. We haven't finalized that process yet. So that's still TBD. Also, we're not sure yet whether we want the agent to try to book appointments directly or just collect information for callbacks.",
+      "reason": "What about the non-emergency after-hours flow"
+    },
+    {
+      "field": "office_hours_flow_summary",
+      "old_value": "Client: During business hours, we want the agent to greet the caller, figure out what they need, collect their name and number, and then try to transfer to our front desk at 214-555-0100. If the front desk doesn't answer after 30 seconds, take a message and let the caller know we'll call back within the hour. Agent: Makes sense. Are there any systems or tools we need to integrate with?",
+      "new_value": "Agent: During business hours - we were transferring to the front desk. Still correct? Client: Yes, but we also hired a new office manager, Sarah, who handles scheduling. If the front desk doesn't pick up, the fallback should mention that Sarah or another team member will return the call.",
+      "reason": "Agent: During business hours — we were transferring to the front desk"
+    },
+    {
+      "field": "questions_or_unknowns",
+      "old_value": [],
+      "new_value": [
+        "we need to confirm our after-hours on-call rotation schedule.",
+        "haven't finalized that process yet.",
+        "TBD.",
+        "not sure yet whether we want the agent to try to book appointments directly or just collect information for callbacks.",
+        "Office address not provided."
+      ],
+      "reason": "Agent: I'll note both of those as open questions"
+    }
+  ]
+}

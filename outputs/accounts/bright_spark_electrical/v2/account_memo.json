@@ -1,0 +1,93 @@
+{
+  "account_id": "bright_spark_electrical",
+  "company_name": "Bright Spark Electrical",
+  "business_hours": {
+    "days": [
+      "monday",
+      "tuesday",
+      "wednesday",
+      "thursday",
+      "friday"
+    ],
+    "start": "7AM",
+    "end": "5PM",
+    "timezone": "MOUNTAIN"
+  },
+  "office_address": null,
+  "services_supported": [
+    "a wide range - panel upgrades",
+    "circuit breaker replacement",
+    "whole-house rewiring",
+    "EV charger installation",
+    "lighting installation",
+    "outlet",
+    "switch work",
+    "ceiling fan installation",
+    "generator installation too",
+    "Electrical"
+  ],
+  "emergency_definition": [
+    "a total power outage at someone's home",
+    "sparking outlets or wiring",
+    "burning smell from electrical panels",
+    "exposed live wires",
+    "if it's an emergency",
+    "we want the agent to collect the caller's name",
+    "callback number",
+    "try one more time. If still no answer",
+    "tell the caller we've logged their emergency",
+    "someone will call back within 30 minutes.\n\nAgent: Got it - 20 second timeout",
+    "1 retry",
+    "number",
+    "what's the call routing?\n\nClient: During business hours",
+    "after the greeting",
+    "finding out what they need",
+    "try to transfer to our office line at 480-555-0100. If nobody picks up after 20 seconds",
+    "take a message",
+    "integrations",
+    "constraints?\n\nClient: We use FieldEdge for our dispatching",
+    "customer management. Don't worry about integrating with it right now",
+    "but keep it in mind for later. Also",
+    "Fire",
+    "Power Outage"
+  ],
+  "emergency_routing_rules": [
+    "what should happen when an emergency call comes in after hours?",
+    "If still no answer, tell the caller we've logged their emergency and someone will call back within 30 minutes.",
+    "try to reach our on-call electrician.",
+    "The on-call number is 480-555-0199.",
+    "I've documented your emergency and our on-call electrician will contact you within 20 minutes.",
+    "For the on-call transfer, we had 20 seconds and 1 retry to 480-555-0199.",
+    "Client: Actually, we got a new on-call rotation system."
+  ],
+  "non_emergency_routing_rules": [
+    "What about non-emergency calls after hours?",
+    "Client: After hours, if it's an emergency, we want the agent to collect the caller's name, callback number, and address.",
+    "If still no answer, tell the caller we've logged their emergency and someone will call back within 30 minutes.",
+    "Client: Just take a message.",
+    "Let them know we'll call back the next business day.",
+    "If nobody picks up after 20 seconds, take a message and tell them we'll return the call within two hours.",
+    "Client: During business hours, after the greeting and finding out what they need, try to transfer to our office line at 480-555-0100.",
+    "Non-emergency after-hours handling - still just take a message?"
+  ],
+  "call_transfer_rules": {
+    "timeout_seconds": 20,
+    "retry_attempts": 1,
+    "failure_message": "also mention that they can email us at service@brightspark",
+    "transfer_number": "480-555-0100",
+    "on_call_number": "480-555-0250"
+  },
+  "integration_constraints": [
+    "Client: We use FieldEdge for our dispatching and customer management.",
+    "Also, never give estimates or pricing over the phone - always tell callers that a technician will provide an on-site estimate.",
+    "Client: We switched from FieldEdge to ServiceTitan last month.",
+    "Agent: Noted - ServiceTitan instead of FieldEdge, and a soft review ask at call close."
+  ],
+  "after_hours_flow_summary": "Non-emergency after-hours handling - still just take a message? Client: Yes, but also ask what type of service they need. That helps us prioritize callbacks in the morning. Agent: During business hours routing - still transferring to 480-555-0100?",
+  "office_hours_flow_summary": "Agent: During business hours routing - still transferring to 480-555-0100? Client: Yes, same office number. But if the transfer fails, also mention that they can email us at service@brightspark.com for non-urgent requests. Agent: Nice.",
+  "questions_or_unknowns": [
+    "Office address not provided.",
+    "We need to figure out whether we want to enable SMS confirmations after dispatching."
+  ],
+  "notes": null
+}

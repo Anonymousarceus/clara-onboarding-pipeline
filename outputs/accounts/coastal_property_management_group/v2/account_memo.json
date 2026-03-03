@@ -1,0 +1,59 @@
+{
+  "account_id": "coastal_property_management_group",
+  "company_name": "Coastal Property Management Group",
+  "business_hours": {
+    "days": [
+      "monday",
+      "tuesday",
+      "wednesday",
+      "thursday"
+    ],
+    "start": "9AM",
+    "end": "1PM",
+    "timezone": "EASTERN"
+  },
+  "office_address": null,
+  "services_supported": [
+    "get those too",
+    "Property Management",
+    "Maintenance",
+    "Electrical"
+  ],
+  "emergency_definition": [
+    "Flooding",
+    "Fire"
+  ],
+  "emergency_routing_rules": [
+    "Client: \"I've escalated your emergency to our on-call maintenance supervisor.",
+    "On-call number for those?",
+    "Emergency failure message - 20 minute callback, call 911 for safety?",
+    "On-call - 813-555-0350, 30 seconds, 2 retries?"
+  ],
+  "non_emergency_routing_rules": [
+    "Agent: Non-emergency after hours calls?",
+    "If they don't pick up in 20 seconds, the agent should offer to take a message and assure the caller we'll return it within the hour.",
+    "You should receive a call back within 20 minutes.",
+    "Our maintenance requests ideally need to match up with work orders in AppFolio, but for now the answering service just needs to collect the info - we'll enter it ourselves.",
+    "During business hours, calls go to your front desk at - what number?",
+    "Agent: Non-emergency after hours - voicemail with name, unit number, phone, description, next-business-day callback."
+  ],
+  "call_transfer_rules": {
+    "timeout_seconds": 15,
+    "retry_attempts": 2,
+    "failure_message": "in 20 seconds, the agent should offer to take a message and assure the caller we'll return it within the hour",
+    "transfer_number": "813-555-0300",
+    "on_call_number": "813-555-0375"
+  },
+  "integration_constraints": [
+    "We also use RingCentral for phones.",
+    "Agent: So AppFolio is your PMS and RingCentral for telephony.",
+    "Client: We're switching from RingCentral to Dialpad next month."
+  ],
+  "after_hours_flow_summary": "Agent: Non-emergency after hours - voicemail with name, unit number, phone, description, next-business-day callback. Still good? Client: Add \"property name\" to the collection list. We manage 12 properties now and just a unit number isn't enough.",
+  "office_hours_flow_summary": "I've recorded your details and someone will return your call within 30 minutes during business hours.\" Agent: From one hour to 30 minutes - great improvement. Emergency definitions - water pipe bursts, flooding, no AC with vulnerable tenants, fire alarms, gas leaks, security breaches, elevator malfunctions. Add anything?",
+  "questions_or_unknowns": [
+    "Office address not provided.",
+    "Failure / no-answer message not specified."
+  ],
+  "notes": "Oh, and change the vulnerable-tenants AC rule - it's not just elderly."
+}

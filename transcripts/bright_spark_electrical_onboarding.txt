@@ -1,0 +1,41 @@
+Agent: Welcome back! This is the onboarding session for Bright Spark Electrical. Let me go through the notes from our demo call and make sure everything is up to date.
+
+Client: Sounds good.
+
+Agent: We had your hours as Monday through Friday, 7 AM to 4 PM Mountain. Still accurate?
+
+Client: Almost — we actually extended to 5 PM recently. So it's Monday through Friday, 7 AM to 5 PM Mountain Time now.
+
+Agent: Got it, updated to 5 PM. Emergency definitions — we had total power outage, sparking outlets, burning smell from panels, exposed live wires, and fire hazard situations. Anything to add?
+
+Client: Yes, add "flickering lights throughout the house" and "tripped breaker that won't reset" as emergencies too. Those can indicate serious issues.
+
+Agent: Good additions. For the on-call transfer, we had 20 seconds and 1 retry to 480-555-0199. Any changes?
+
+Client: Actually, we got a new on-call rotation system. The number changed to 480-555-0250. Keep the 20 second timeout but increase retries to 2. Sometimes the techs are on ladders and need extra time.
+
+Agent: So 480-555-0250, 20 seconds, 2 retries. And the failure message?
+
+Client: Update it to: "I understand this is urgent. I've documented your emergency and our on-call electrician will contact you within 20 minutes. If it's a life-threatening situation, please call 911 immediately."
+
+Agent: Great safety addition. Non-emergency after-hours handling — still just take a message?
+
+Client: Yes, but also ask what type of service they need. That helps us prioritize callbacks in the morning.
+
+Agent: During business hours routing — still transferring to 480-555-0100?
+
+Client: Yes, same office number. But if the transfer fails, also mention that they can email us at service@brightspark.com for non-urgent requests.
+
+Agent: Nice. Any integration changes?
+
+Client: We switched from FieldEdge to ServiceTitan last month. So update that reference. Also, we just got set up on Yelp and Google Business — we want the agent to ask satisfied callers if they'd mind leaving us a review, but only at the very end of the call and only if the issue was resolved.
+
+Agent: Noted — ServiceTitan instead of FieldEdge, and a soft review ask at call close. Services — any additions?
+
+Client: We started offering smart home wiring and home automation electrical work. Also surge protection installation.
+
+Agent: Great. Anything else?
+
+Client: We need to figure out whether we want to enable SMS confirmations after dispatching. That's not decided yet.
+
+Agent: I'll note that as an open item. Thanks for the thorough update!

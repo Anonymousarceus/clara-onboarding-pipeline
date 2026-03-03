@@ -1,0 +1,61 @@
+{
+  "account_id": "summit_hvac_solutions",
+  "company_name": "Summit HVAC Solutions",
+  "business_hours": {
+    "days": [
+      "monday",
+      "tuesday",
+      "wednesday",
+      "thursday",
+      "friday"
+    ],
+    "start": "8AM",
+    "end": "5PM",
+    "timezone": "MOUNTAIN"
+  },
+  "office_address": null,
+  "services_supported": [
+    "heating",
+    "ventilation",
+    "air conditioning for residential",
+    "small commercial buildings in the Denver",
+    "Colorado area",
+    "Hvac",
+    "Cleaning",
+    "Cooling"
+  ],
+  "emergency_definition": [
+    "Flooding",
+    "No Heat",
+    "Carbon Monoxide"
+  ],
+  "emergency_routing_rules": [
+    "call our emergency dispatch line at 303-555-0188."
+  ],
+  "non_emergency_routing_rules": [
+    "Non-emergency after hours?",
+    "Client: Collect their name, phone, and address immediately.",
+    "Client: Take a message - name, phone, brief description.",
+    "Next business day callback.",
+    "If no one picks up in 25 seconds, take the message and tell them we'll call back within an hour.",
+    "Client: Try to connect to our front desk at 303-555-0100."
+  ],
+  "call_transfer_rules": {
+    "timeout_seconds": null,
+    "retry_attempts": 1,
+    "failure_message": null,
+    "transfer_number": "303-555-0100",
+    "on_call_number": "303-555-0188"
+  },
+  "integration_constraints": [
+    "Client: We use Housecall Pro for scheduling and dispatching."
+  ],
+  "after_hours_flow_summary": "We also have weekend availability for emergencies only. Agent: Got it. What services do you provide? Client: AC installation and repair, furnace installation and repair, heat pump systems, ductwork installation and cleaning, air quality testing, thermostat installation including smart thermostats, refrigerant recharge, and seasonal tune-ups for both heating and cooling. After-hours emergency handling? Client: Collect their name, phone, and address immediately. Then call our emergency dispatch li",
+  "office_hours_flow_summary": "Agent: Business hours routing? Client: Try to connect to our front desk at 303-555-0100. If no one picks up in 25 seconds, take the message and tell them we'll call back within an hour. Agent: Any software or constraints?",
+  "questions_or_unknowns": [
+    "Office address not provided.",
+    "Call transfer timeout not specified.",
+    "Failure / no-answer message not specified."
+  ],
+  "notes": "Important: never tell a caller what the repair will cost"
+}

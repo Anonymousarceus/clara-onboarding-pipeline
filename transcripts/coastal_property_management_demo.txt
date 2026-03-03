@@ -1,0 +1,57 @@
+Agent: Thanks for booking a demo with Clara AI! Can I get the name of the business?
+
+Client: Sure — Coastal Property Management Group. We manage residential and commercial properties along the Gulf Coast area.
+
+Agent: Nice. And where's your main office?
+
+Client: 800 Bayshore Boulevard, Suite 210, Tampa, Florida 33606.
+
+Agent: Great. Business hours?
+
+Client: Monday through Friday, 9 AM to 6 PM Eastern. We also have a Saturday morning half-day — 9 AM to 1 PM.
+
+Agent: So Monday through Friday 9 AM to 6 PM, Saturday 9 AM to 1 PM, Eastern. Got it. What types of calls do you get?
+
+Client: Tenant calls mostly. Maintenance requests — leaking pipes, broken AC, pest sightings, lockouts. We also get prospective tenant calls asking about available units. And owner calls checking on their properties.
+
+Agent: That's several buckets. Let me walk through what Clara's agent can handle. During business hours, calls go to your front desk at — what number?
+
+Client: 813-555-0300. If they don't pick up in 20 seconds, the agent should offer to take a message and assure the caller we'll return it within the hour.
+
+Agent: 813-555-0300, 20 seconds timeout. Failure message after timeout?
+
+Client: Something like: "Our office team is currently assisting other callers. I've noted your information and a property manager will return your call within the hour."
+
+Agent: Straightforward. Now after hours — any emergencies?
+
+Client: Absolutely. Water pipe bursts, flooding, no AC in summer when there are vulnerable tenants like elderly residents, fire or fire alarm activations, gas leaks, security breaches like broken locks or break-ins, and elevator malfunctions in our commercial buildings.
+
+Agent: Comprehensive list. On-call number for those?
+
+Client: 813-555-0350. That's our 24/7 maintenance supervisor line. 30 second timeout, 2 retries.
+
+Agent: Failure message for emergencies?
+
+Client: "I've escalated your emergency to our on-call maintenance supervisor. You should receive a call back within 20 minutes. If there is an immediate safety threat, please call 911."
+
+Agent: Non-emergency after hours calls?
+
+Client: Just voicemail. Ask for their name, unit number or property address, phone number, and a brief description of the issue. Promise a next-business-day callback.
+
+Agent: Any integrations with software?
+
+Client: We use AppFolio for property management. Our maintenance requests ideally need to match up with work orders in AppFolio, but for now the answering service just needs to collect the info — we'll enter it ourselves. We also use RingCentral for phones.
+
+Agent: So AppFolio is your PMS and RingCentral for telephony. Noted. Anything else?
+
+Client: We're a licensed and insured property management company — LCAM certified — and we want the agent to sound professional but warm. A lot of our tenants are anxious when they call about issues, so empathy matters.
+
+Agent: Makes sense. Services list to confirm: maintenance requests, prospective tenant inquiries, owner calls, emergency dispatch?
+
+Client: Yes. And add "lease renewal inquiries" — we do get those too.
+
+Agent: Got it. Any areas you're unsure about?
+
+Client: We're debating whether to have the AI agent attempt to troubleshoot simple issues — like resetting a breaker or checking if a toilet valve is shut off. For now, skip that. Just collect and route.
+
+Agent: Noted — collect and route only. Great demo overview!

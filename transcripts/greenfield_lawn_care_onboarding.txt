@@ -1,0 +1,41 @@
+Agent: Welcome to the onboarding session for Greenfield Lawn Care. Let's review and update everything from the demo call.
+
+Client: Let's do it.
+
+Agent: Business hours — we had Monday through Saturday, 8 AM to 6 PM Eastern. Still correct?
+
+Client: Yes, that's still right.
+
+Agent: Emergency definitions — broken irrigation line flooding a yard, fallen tree branch blocking driveway or causing damage, active property damage. Adding anything?
+
+Client: Yes — add "sinkhole forming in yard" and "gas line hit during digging." Both of those have happened before and need immediate attention.
+
+Agent: Noted. On-call transfer — 404-555-0333, 25 seconds, 1 retry. Any changes?
+
+Client: The number is still mine. But let's change the timeout to 30 seconds. I'm often outside and it takes me a minute to get to my phone. Keep the retry at 1.
+
+Agent: 30 seconds timeout, 1 retry. Failure message?
+
+Client: Say "I've recorded your urgent request. Our owner will return your call as soon as possible, typically within one hour. If there is an active water leak, we recommend shutting off the main water supply valve until we can assist."
+
+Agent: Perfect — practical and helpful. Non-emergency after hours?
+
+Client: Same — take a message with name, number, service needed. One business day callback.
+
+Agent: During business hours — still transferring to 404-555-0300?
+
+Client: Yes, same number. No changes to the business hours flow.
+
+Agent: Integrations?
+
+Client: We're still on Jobber. But we also started using Google Calendar to share the crew's daily schedule. Might want to integrate that eventually. Also, we added a partnership with a local nursery — if someone asks about plant selection, we can refer them to Green Thumb Nursery, but don't give their number out, just say we work with a nursery partner.
+
+Agent: Got it. Services — any updates?
+
+Client: We added artificial turf installation and drainage solutions to our service list. Those are getting more popular.
+
+Agent: Great additions. Anything else?
+
+Client: We're thinking about offering snow removal in winter, but that's not confirmed yet. Don't add it for now. Also, we still need to decide how we want to handle Spanish-speaking callers — we have two bilingual crew members but haven't figured out the routing.
+
+Agent: I'll flag both as open questions. Thanks for the updates!

@@ -1,0 +1,41 @@
+Agent: Welcome back! This is the onboarding call for Summit HVAC Solutions. Let's go through your setup and update anything that's changed.
+
+Client: Ready when you are.
+
+Agent: Business hours — Monday through Friday, 8 AM to 5 PM Mountain. Still right?
+
+Client: We actually just started offering Saturday service. So now it's Monday through Saturday, 8 AM to 5 PM Mountain Time.
+
+Agent: Updated to include Saturday. Emergency definitions — we had no heat below freezing, no AC above 95, gas smell, carbon monoxide alarm, refrigerant leak, and condensate overflow. Anything to add?
+
+Client: Add "pilot light won't stay lit" and "strange noises from furnace" — both can be signs of dangerous conditions. Oh, and "frozen pipes due to heating failure" should be an emergency too.
+
+Agent: Three additions. On-call dispatch — 303-555-0188, 30 seconds, 1 retry. Still accurate?
+
+Client: Change the number to 303-555-0200. We consolidated our dispatch. Keep the 30 second timeout but bump retries to 2.
+
+Agent: 303-555-0200, 30 seconds, 2 retries. Failure message?
+
+Client: Let's update it to: "I've logged your emergency with our dispatch team. A certified technician will contact you within 30 minutes. If you smell gas, please evacuate your home immediately and call your gas utility provider."
+
+Agent: Shortened from 45 to 30 minutes — nice improvement. Non-emergency after hours — still take a message?
+
+Client: Yes, same process. But also ask if they want a morning or afternoon callback slot — it helps us schedule.
+
+Agent: During office hours — still 303-555-0100, 25 second timeout?
+
+Client: Yes, but we hired a dedicated dispatcher named Mike. If the main line doesn't pick up, the fallback message should mention that Mike or another team member will return their call promptly.
+
+Agent: Got it. Integrations or constraints?
+
+Client: We're migrating from Housecall Pro to ServiceTitan. The migration should be done by end of month. Also, we're now on the BBB and want the agent to mention our A+ BBB rating if a caller seems hesitant about using us — just a trust signal.
+
+Agent: Noted. Service updates?
+
+Client: We added indoor air quality solutions — UV germicidal lights, whole-home humidifiers, and air purification systems. Also started doing mini-split installations.
+
+Agent: Four new service lines. Anything else?
+
+Client: We're considering adding a membership or maintenance plan that we'd want the agent to mention to callers, but we haven't finalized the pricing or details yet. Flag that as pending.
+
+Agent: Will do. Thanks for the updates!

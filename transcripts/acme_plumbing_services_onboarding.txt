@@ -1,0 +1,45 @@
+Agent: Welcome back! This is the onboarding session for Acme Plumbing Services. I've got the notes from our demo call — let's go through everything and fill in any gaps. Sound good?
+
+Client: Sounds good, let's do it.
+
+Agent: First, let me confirm your business hours. We had Monday through Friday, 8 AM to 5 PM Central. Is that still correct?
+
+Client: Actually, we recently extended our hours. We're now open Monday through Saturday. Same time, 8 AM to 5 PM, but we added Saturday service starting this month.
+
+Agent: Great, so Monday through Saturday, 8 AM to 5 PM Central. Now, about the emergency definitions — we had burst pipe, flooding, gas leak, sewer backup, no hot water, and water heater leaking. Anything to add?
+
+Client: Yes, we should also include carbon monoxide detection alerts and any situation where there's standing water in the basement. Those should be treated as emergencies too.
+
+Agent: Perfect, adding those. Now, for the on-call transfer — we had 214-555-0199, 30 seconds timeout and 1 retry. Does that still work?
+
+Client: Actually the on-call number changed to 214-555-0250. And let's change the timeout to 45 seconds. Sometimes the techs need a few extra rings to pick up. But keep the retry at 1.
+
+Agent: 45 seconds timeout, 1 retry. And the failure message — we had something about calling back within 15 minutes. Any changes?
+
+Client: Let's update that to say: "I apologize for the inconvenience. I've logged your emergency and a technician will contact you within 10 minutes. If you don't hear back, please call us again."
+
+Agent: Got it. What about the non-emergency after-hours flow? Any changes there?
+
+Client: That's fine as is. Just take a message, collect info, and confirm next business day follow-up.
+
+Agent: During business hours — we were transferring to the front desk. Still correct?
+
+Client: Yes, but we also hired a new office manager, Sarah, who handles scheduling. If the front desk doesn't pick up, the fallback should mention that Sarah or another team member will return the call. Just so it sounds more personal.
+
+Agent: Nice touch. I'll adjust the fallback to reference a team member by role. Now, about integrations — we noted ServiceTitan. Anything else?
+
+Client: We just started using Google Calendar for the technicians' schedules. It would be nice to eventually sync appointments there. Also, we signed up for Housecall Pro as a backup dispatching system. Neither needs to be integrated now, but keep them on the radar.
+
+Agent: Noted — Google Calendar and Housecall Pro as future integrations. Any changes to services offered?
+
+Client: Actually yes — we officially launched HVAC services last week. So you can add heating, cooling, and air conditioning to our service list.
+
+Agent: Exciting! I'll add those. Anything else we should cover?
+
+Client: I think we need to confirm our after-hours on-call rotation schedule. We haven't finalized that process yet. So that's still TBD. Also, we're not sure yet whether we want the agent to try to book appointments directly or just collect information for callbacks.
+
+Agent: I'll note both of those as open questions. Anything else?
+
+Client: That's it for now. Thanks for being thorough!
+
+Agent: Happy to help. We'll get the updated config built and sent over for your review. Talk soon!

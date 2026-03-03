@@ -1,0 +1,67 @@
+{
+  "account_id": "acme_plumbing_services",
+  "company_name": "Acme Plumbing Services",
+  "business_hours": {
+    "days": [
+      "monday",
+      "tuesday",
+      "wednesday",
+      "thursday",
+      "friday"
+    ],
+    "start": "8AM",
+    "end": "5PM",
+    "timezone": "CENTRAL"
+  },
+  "office_address": "4521 Commerce Street, Dallas, TX 75201",
+  "services_supported": [
+    "residential",
+    "commercial plumbing - everything from drain cleaning",
+    "water heater installation",
+    "repair",
+    "sewer line work",
+    "leak detection",
+    "pipe repair",
+    "kitchen remodeling",
+    "24/7 emergency plumbing services",
+    "have an after-hours emergency line"
+  ],
+  "emergency_definition": [
+    "a burst pipe",
+    "major flooding",
+    "gas leak",
+    "sewer backup",
+    "no hot water in winter",
+    "water heater leaking"
+  ],
+  "emergency_routing_rules": [
+    "try to transfer them to our on-call technician at 214-555-0199.",
+    "The on-call number rotates weekly, but we'll update that."
+  ],
+  "non_emergency_routing_rules": [
+    "What about non-emergency calls that come in after hours?",
+    "Client: For non-emergencies after hours, just take a message.",
+    "Client: If it's an emergency after hours, we want the agent to collect the caller's name, phone number, and address right away.",
+    "Collect their name, phone number, and a brief description of the issue.",
+    "Let them know someone will call them back the next business day.",
+    "Client: During business hours, we want the agent to greet the caller, figure out what they need, collect their name and number, and then try to transfer to our front desk at 214-555-0100.",
+    "If the front desk doesn't answer after 30 seconds, take a message and let the caller know we'll call back within the hour."
+  ],
+  "call_transfer_rules": {
+    "timeout_seconds": 30,
+    "retry_attempts": 1,
+    "failure_message": "we'll call back within the hour",
+    "transfer_number": "214-555-0100",
+    "on_call_number": "214-555-0199"
+  },
+  "integration_constraints": [
+    "Client: We use ServiceTitan for dispatching and scheduling.",
+    "Eventually we'd love to have the system create jobs directly in ServiceTitan, but for now, just make sure nothing conflicts with it.",
+    "Agent: Noted - ServiceTitan integration down the road, no pricing info shared.",
+    "Also, we must not share any pricing information with callers - they should always be told that a team member will provide a quote."
+  ],
+  "after_hours_flow_summary": "But like I said, we do have an after-hours emergency line. Agent: Got it. Monday through Friday, 8 AM to 5 PM Central. Now, can you walk me through what you'd consider an emergency? And when someone calls in with one of those emergencies after hours, what should happen? Client: If it's an emergency after hours, we want the agent to collect the caller's name, phone number, and address right away. Then try to transfer them to our on-call technician at 214-555-0199. The on-call number rotates weekl",
+  "office_hours_flow_summary": "Client: During business hours, we want the agent to greet the caller, figure out what they need, collect their name and number, and then try to transfer to our front desk at 214-555-0100. If the front desk doesn't answer after 30 seconds, take a message and let the caller know we'll call back within the hour. Agent: Makes sense. Are there any systems or tools we need to integrate with?",
+  "questions_or_unknowns": [],
+  "notes": "Oh, and we offer 24/7 emergency plumbing services. | one more thing - we're thinking about adding HVAC services in the next quarter, but that's not confirmed yet."
+}

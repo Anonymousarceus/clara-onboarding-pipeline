@@ -1,0 +1,29 @@
+{
+  "name": "demo_to_v1",
+  "description": "Pipeline A — Convert a demo call transcript into a v1 Account Memo and Retell Agent Spec.",
+  "steps": [
+    {
+      "step": 1,
+      "action": "read_transcript",
+      "description": "Read and normalise the raw demo-call transcript."
+    },
+    {
+      "step": 2,
+      "action": "extract_fields",
+      "description": "Run rule-based extraction (regex + keyword matching) to produce a structured Account Memo JSON."
+    },
+    {
+      "step": 3,
+      "action": "generate_agent_spec",
+      "description": "Build a Retell Agent Draft Spec JSON (v1) from the extracted memo using template strings."
+    },
+    {
+      "step": 4,
+      "action": "persist",
+      "description": "Write account_memo.json and agent_spec.json to outputs/accounts/<account_id>/v1/."
+    }
+  ],
+  "entry_point": "scripts/runDemoPipeline.js",
+  "input": "transcripts/<demo_transcript>.txt",
+  "output_dir": "outputs/accounts/<account_id>/v1/"
+}

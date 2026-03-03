@@ -1,0 +1,127 @@
+{
+  "account_id": "greenfield_lawn_care",
+  "generated_at": "2026-03-03T14:06:25.834Z",
+  "from_version": "v1",
+  "to_version": "v2",
+  "total_changes": 8,
+  "changes": [
+    {
+      "field": "emergency_definition",
+      "old_value": [
+        "a plumber would. But I'd say a broken irrigation line that's flooding a yard",
+        "a large tree branch that fell",
+        "is blocking a driveway or damaging a structure",
+        "fallen tree - collect their name",
+        "number",
+        "address. Then try to reach me directly",
+        "my cell is 404-555-0333. If I don't answer in 25 seconds",
+        "try once more. If I still don't answer",
+        "let them know I'll call back first thing in the morning",
+        "if there's active water damage",
+        "suggest they shut off their main water valve.\n\nAgent: Good practical advice there. 25 seconds",
+        "1 retry",
+        "practical guidance. Non-emergency after hours?\n\nClient: Take a message with their name",
+        "just take a message",
+        "invoicing. No integration needed for now. Also",
+        "never commit to a specific price over the phone - always say an estimator will come out f"
+      ],
+      "new_value": [
+        "a plumber would. But I'd say a broken irrigation line that's flooding a yard",
+        "a large tree branch that fell",
+        "is blocking a driveway or damaging a structure",
+        "fallen tree - collect their name",
+        "number",
+        "address. Then try to reach me directly",
+        "my cell is 404-555-0333. If I don't answer in 25 seconds",
+        "try once more. If I still don't answer",
+        "let them know I'll call back first thing in the morning",
+        "if there's active water damage",
+        "suggest they shut off their main water valve.\n\nAgent: Good practical advice there. 25 seconds",
+        "1 retry",
+        "practical guidance. Non-emergency after hours?\n\nClient: Take a message with their name",
+        "just take a message",
+        "invoicing. No integration needed for now. Also",
+        "never commit to a specific price over the phone - always say an estimator will come out f",
+        "Flooding"
+      ],
+      "reason": "Agent: Emergency definitions — broken irrigation line flooding a yard, fallen tree branch blocking driveway or causing damage, active property damage"
+    },
+    {
+      "field": "emergency_routing_rules",
+      "old_value": [],
+      "new_value": [
+        "On-call transfer - 404-555-0333, 25 seconds, 1 retry."
+      ],
+      "reason": "Agent: Emergency definitions — broken irrigation line flooding a yard, fallen tree branch blocking driveway or causing damage, active property damage"
+    },
+    {
+      "field": "non_emergency_routing_rules",
+      "old_value": [
+        "Non-emergency after hours?",
+        "Client: If it sounds urgent - like active flooding from irrigation or a fallen tree - collect their name, number, and address.",
+        "If I still don't answer, let them know I'll call back first thing in the morning, and if there's active water damage, suggest they shut off their main water valve.",
+        "Client: Take a message with their name, number, and what service they need.",
+        "Say we'll follow up within one business day.",
+        "If no answer after 20 seconds, just take a message and tell them we'll call back within a couple hours.",
+        "Client: Transfer to our office phone at 404-555-0300."
+      ],
+      "new_value": [
+        "Non-emergency after hours?",
+        "Client: If it sounds urgent - like active flooding from irrigation or a fallen tree - collect their name, number, and address.",
+        "If I still don't answer, let them know I'll call back first thing in the morning, and if there's active water damage, suggest they shut off their main water valve.",
+        "Client: Take a message with their name, number, and what service they need.",
+        "Say we'll follow up within one business day.",
+        "If no answer after 20 seconds, just take a message and tell them we'll call back within a couple hours.",
+        "Client: Transfer to our office phone at 404-555-0300.",
+        "Client: Same - take a message with name, number, service needed."
+      ],
+      "reason": "Non-emergency after hours"
+    },
+    {
+      "field": "call_transfer_rules.timeout_seconds",
+      "old_value": 20,
+      "new_value": 30,
+      "reason": "On-call transfer — 404-555-0333, 25 seconds, 1 retry"
+    },
+    {
+      "field": "integration_constraints",
+      "old_value": [
+        "Client: We use Jobber for scheduling and invoicing."
+      ],
+      "new_value": [
+        "Client: We use Jobber for scheduling and invoicing.",
+        "Client: We're still on Jobber.",
+        "But we also started using Google Calendar to share the crew's daily schedule.",
+        "Also, we added a partnership with a local nursery - if someone asks about plant selection, we can refer them to Green Thumb Nursery, but don't give their number out, just say we work with a nursery partner."
+      ],
+      "reason": "Agent: Integrations"
+    },
+    {
+      "field": "after_hours_flow_summary",
+      "old_value": "What should happen with an urgent call after hours? Client: If it sounds urgent - like active flooding from irrigation or a fallen tree - collect their name, number, and address. Then try to reach me directly, my cell is 404-555-0333. If I don't answer in 25 seconds, try once more. Non-emergency after hours? Client: Take a message with their name, number, and what service they need. Say we'll follow up within one business day. Agent: During business hours?",
+      "new_value": "Non-emergency after hours? Client: Same - take a message with name, number, service needed. One business day callback. Agent: During business hours - still transferring to 404-555-0300?",
+      "reason": "Non-emergency after hours"
+    },
+    {
+      "field": "office_hours_flow_summary",
+      "old_value": "Agent: During business hours? Client: Transfer to our office phone at 404-555-0300. If no answer after 20 seconds, just take a message and tell them we'll call back within a couple hours. Agent: Any tools or systems?",
+      "new_value": "Agent: During business hours - still transferring to 404-555-0300? Client: Yes, same number. No changes to the business hours flow. Agent: Integrations? Client: We're still on Jobber. But we also started using Google Calendar to share the crew's daily schedule.",
+      "reason": "Agent: During business hours — still transferring to 404-555-0300"
+    },
+    {
+      "field": "questions_or_unknowns",
+      "old_value": [
+        "Emergency routing/dispatch rules not specified.",
+        "Office address not provided."
+      ],
+      "new_value": [
+        "Emergency routing/dispatch rules not specified.",
+        "Office address not provided.",
+        "we still need to decide how we want to handle Spanish-speaking callers - we have two bilingual crew members but haven't figured out the routing.",
+        "No services explicitly listed.",
+        "Failure / no-answer message not specified."
+      ],
+      "reason": "Agent: I'll flag both as open questions"
+    }
+  ]
+}

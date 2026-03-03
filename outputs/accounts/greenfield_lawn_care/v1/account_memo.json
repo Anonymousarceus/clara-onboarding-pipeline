@@ -1,0 +1,67 @@
+{
+  "account_id": "greenfield_lawn_care",
+  "company_name": "Greenfield Lawn Care",
+  "business_hours": {
+    "days": [
+      "monday",
+      "tuesday",
+      "wednesday",
+      "thursday",
+      "friday",
+      "saturday"
+    ],
+    "start": "8AM",
+    "end": "6PM",
+    "timezone": "EASTERN"
+  },
+  "office_address": null,
+  "services_supported": [
+    "Landscaping",
+    "Maintenance"
+  ],
+  "emergency_definition": [
+    "a plumber would. But I'd say a broken irrigation line that's flooding a yard",
+    "a large tree branch that fell",
+    "is blocking a driveway or damaging a structure",
+    "fallen tree - collect their name",
+    "number",
+    "address. Then try to reach me directly",
+    "my cell is 404-555-0333. If I don't answer in 25 seconds",
+    "try once more. If I still don't answer",
+    "let them know I'll call back first thing in the morning",
+    "if there's active water damage",
+    "suggest they shut off their main water valve.\n\nAgent: Good practical advice there. 25 seconds",
+    "1 retry",
+    "practical guidance. Non-emergency after hours?\n\nClient: Take a message with their name",
+    "just take a message",
+    "invoicing. No integration needed for now. Also",
+    "never commit to a specific price over the phone - always say an estimator will come out f"
+  ],
+  "emergency_routing_rules": [],
+  "non_emergency_routing_rules": [
+    "Non-emergency after hours?",
+    "Client: If it sounds urgent - like active flooding from irrigation or a fallen tree - collect their name, number, and address.",
+    "If I still don't answer, let them know I'll call back first thing in the morning, and if there's active water damage, suggest they shut off their main water valve.",
+    "Client: Take a message with their name, number, and what service they need.",
+    "Say we'll follow up within one business day.",
+    "If no answer after 20 seconds, just take a message and tell them we'll call back within a couple hours.",
+    "Client: Transfer to our office phone at 404-555-0300."
+  ],
+  "call_transfer_rules": {
+    "timeout_seconds": 20,
+    "retry_attempts": 1,
+    "failure_message": "I'll call back first thing in the morning, and if there's active water damage, suggest they shut off their main water valve",
+    "transfer_number": "404-555-0300",
+    "on_call_number": "404-555-0333"
+  },
+  "integration_constraints": [
+    "Client: We use Jobber for scheduling and invoicing."
+  ],
+  "after_hours_flow_summary": "What should happen with an urgent call after hours? Client: If it sounds urgent - like active flooding from irrigation or a fallen tree - collect their name, number, and address. Then try to reach me directly, my cell is 404-555-0333. If I don't answer in 25 seconds, try once more. Non-emergency after hours? Client: Take a message with their name, number, and what service they need. Say we'll follow up within one business day. Agent: During business hours?",
+  "office_hours_flow_summary": "Agent: During business hours? Client: Transfer to our office phone at 404-555-0300. If no answer after 20 seconds, just take a message and tell them we'll call back within a couple hours. Agent: Any tools or systems?",
+  "questions_or_unknowns": [
+    "Emergency routing/dispatch rules not specified.",
+    "Office address not provided."
+  ],
+  "notes": null
+}

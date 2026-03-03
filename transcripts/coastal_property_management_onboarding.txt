@@ -1,0 +1,45 @@
+Agent: Welcome to the onboarding call for Coastal Property Management Group. Let's verify everything and capture any changes since the demo.
+
+Client: Thanks. We've had a couple updates since we last talked.
+
+Agent: Let's start with business hours — Monday through Friday 9 AM to 6 PM, Saturday 9 AM to 1 PM, Eastern. Still correct?
+
+Client: Actually, we're extending Friday hours. Now it's Monday through Thursday 9 AM to 6 PM, Friday 9 AM to 7 PM, and Saturday 9 AM to 1 PM Eastern.
+
+Agent: Friday extended to 7 PM. Office transfer — 813-555-0300, 20 seconds?
+
+Client: Change the timeout to 15 seconds. We've noticed 20 feels too long for callers. Keep the number the same.
+
+Agent: 15 seconds. Failure message was about returning the call within the hour — keep that?
+
+Client: Update it to: "Our property management team is currently on another line. I've recorded your details and someone will return your call within 30 minutes during business hours."
+
+Agent: From one hour to 30 minutes — great improvement. Emergency definitions — water pipe bursts, flooding, no AC with vulnerable tenants, fire alarms, gas leaks, security breaches, elevator malfunctions. Add anything?
+
+Client: Add "sewage backup" and "electrical outage affecting common areas." Those should both be treated as emergencies. Oh, and change the vulnerable-tenants AC rule — it's not just elderly. Any tenant during excessive heat warnings issued by the county should qualify.
+
+Agent: Three updates there. On-call — 813-555-0350, 30 seconds, 2 retries?
+
+Client: The number changed to 813-555-0375. Our maintenance supervisor got a new direct line. Keep the 30 seconds and 2 retries.
+
+Agent: 813-555-0375. Emergency failure message — 20 minute callback, call 911 for safety?
+
+Client: Change 20 minutes to 15 minutes. Rest stays the same.
+
+Agent: Non-emergency after hours — voicemail with name, unit number, phone, description, next-business-day callback. Still good?
+
+Client: Add "property name" to the collection list. We manage 12 properties now and just a unit number isn't enough. We need both property name and unit number.
+
+Agent: Added property name. Integrations — AppFolio and RingCentral?
+
+Client: We're switching from RingCentral to Dialpad next month. Also, we just started using Buildium alongside AppFolio for our commercial properties — so it's AppFolio for residential and Buildium for commercial.
+
+Agent: Dual PMS setup plus Dialpad migration. Services — maintenance requests, tenant inquiries, owner calls, emergency dispatch, lease renewal inquiries. Updates?
+
+Client: Add "HOA violation reporting" — some of our properties are in HOA communities and tenants call us about neighbor violations that we need to pass along. Also add "move-in and move-out scheduling."
+
+Agent: Two additions. Anything else?
+
+Client: We're still debating the self-service troubleshooting thing from the demo. Table that for now. But one new question — can the agent handle Spanish-speaking callers? Maybe 30 percent of our tenants speak Spanish primarily. We'd like bilingual support if possible.
+
+Agent: I'll flag the bilingual question as open. Thanks for the detailed updates!

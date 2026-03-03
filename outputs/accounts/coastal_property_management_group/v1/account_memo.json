@@ -1,0 +1,54 @@
+{
+  "account_id": "coastal_property_management_group",
+  "company_name": "Coastal Property Management Group",
+  "business_hours": {
+    "days": [
+      "monday",
+      "tuesday",
+      "wednesday",
+      "thursday",
+      "friday"
+    ],
+    "start": "9AM",
+    "end": "1PM",
+    "timezone": "EASTERN"
+  },
+  "office_address": null,
+  "services_supported": [
+    "get those too",
+    "Property Management",
+    "Maintenance"
+  ],
+  "emergency_definition": [
+    "Flooding",
+    "Fire"
+  ],
+  "emergency_routing_rules": [
+    "Client: \"I've escalated your emergency to our on-call maintenance supervisor.",
+    "On-call number for those?"
+  ],
+  "non_emergency_routing_rules": [
+    "Agent: Non-emergency after hours calls?",
+    "If they don't pick up in 20 seconds, the agent should offer to take a message and assure the caller we'll return it within the hour.",
+    "You should receive a call back within 20 minutes.",
+    "Our maintenance requests ideally need to match up with work orders in AppFolio, but for now the answering service just needs to collect the info - we'll enter it ourselves.",
+    "During business hours, calls go to your front desk at - what number?"
+  ],
+  "call_transfer_rules": {
+    "timeout_seconds": 30,
+    "retry_attempts": 2,
+    "failure_message": "in 20 seconds, the agent should offer to take a message and assure the caller we'll return it within the hour",
+    "transfer_number": "813-555-0300",
+    "on_call_number": "813-555-0350"
+  },
+  "integration_constraints": [
+    "We also use RingCentral for phones.",
+    "Agent: So AppFolio is your PMS and RingCentral for telephony."
+  ],
+  "after_hours_flow_summary": "Now after hours - any emergencies? Client: Absolutely. Water pipe bursts, flooding, no AC in summer when there are vulnerable tenants like elderly residents, fire or fire alarm activations, gas leaks, security breaches like broken locks or break-ins, and elevator malfunctions in our commercial buildings. Agent: Comprehensive list. Agent: Non-emergency after hours calls? Client: Just voicemail. Ask for their name, unit number or property address, phone number, and a brief description of the issue",
+  "office_hours_flow_summary": "During business hours, calls go to your front desk at - what number? Client: 813-555-0300. If they don't pick up in 20 seconds, the agent should offer to take a message and assure the caller we'll return it within the hour. Agent: 813-555-0300, 20 seconds timeout.",
+  "questions_or_unknowns": [
+    "Office address not provided."
+  ],
+  "notes": null
+}

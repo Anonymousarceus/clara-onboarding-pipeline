@@ -1,0 +1,144 @@
+{
+  "account_id": "summit_hvac_solutions",
+  "generated_at": "2026-03-03T14:06:25.846Z",
+  "from_version": "v1",
+  "to_version": "v2",
+  "total_changes": 11,
+  "changes": [
+    {
+      "field": "business_hours.days",
+      "old_value": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "new_value": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday",
+        "saturday"
+      ],
+      "reason": "Agent: Business hours — Monday through Friday, 8 AM to 5 PM Mountain"
+    },
+    {
+      "field": "services_supported",
+      "old_value": [
+        "heating",
+        "ventilation",
+        "air conditioning for residential",
+        "small commercial buildings in the Denver",
+        "Colorado area",
+        "Hvac",
+        "Cleaning",
+        "Cooling"
+      ],
+      "new_value": [
+        "heating",
+        "ventilation",
+        "air conditioning for residential",
+        "small commercial buildings in the Denver",
+        "Colorado area",
+        "Hvac",
+        "Cleaning",
+        "Cooling",
+        "Maintenance"
+      ],
+      "reason": "Updated during onboarding."
+    },
+    {
+      "field": "emergency_routing_rules",
+      "old_value": [
+        "call our emergency dispatch line at 303-555-0188."
+      ],
+      "new_value": [
+        "call our emergency dispatch line at 303-555-0188.",
+        "Client: Let's update it to: \"I've logged your emergency with our dispatch team.",
+        "On-call dispatch - 303-555-0188, 30 seconds, 1 retry.",
+        "But also ask if they want a morning or afternoon callback slot - it helps us schedule."
+      ],
+      "reason": "Emergency definitions — we had no heat below freezing, no AC above 95, gas smell, carbon monoxide alarm, refrigerant leak, and condensate overflow"
+    },
+    {
+      "field": "non_emergency_routing_rules",
+      "old_value": [
+        "Non-emergency after hours?",
+        "Client: Collect their name, phone, and address immediately.",
+        "Client: Take a message - name, phone, brief description.",
+        "Next business day callback.",
+        "If no one picks up in 25 seconds, take the message and tell them we'll call back within an hour.",
+        "Client: Try to connect to our front desk at 303-555-0100."
+      ],
+      "new_value": [
+        "Non-emergency after hours?",
+        "Client: Collect their name, phone, and address immediately.",
+        "Client: Take a message - name, phone, brief description.",
+        "Next business day callback.",
+        "If no one picks up in 25 seconds, take the message and tell them we'll call back within an hour.",
+        "Client: Try to connect to our front desk at 303-555-0100.",
+        "Non-emergency after hours - still take a message?"
+      ],
+      "reason": "Non-emergency after hours — still take a message"
+    },
+    {
+      "field": "call_transfer_rules.timeout_seconds",
+      "old_value": null,
+      "new_value": 25,
+      "reason": "On-call dispatch — 303-555-0188, 30 seconds, 1 retry"
+    },
+    {
+      "field": "call_transfer_rules.on_call_number",
+      "old_value": "303-555-0188",
+      "new_value": "303-555-0200",
+      "reason": "This is the onboarding call for Summit HVAC Solutions"
+    },
+    {
+      "field": "integration_constraints",
+      "old_value": [
+        "Client: We use Housecall Pro for scheduling and dispatching."
+      ],
+      "new_value": [
+        "Client: We use Housecall Pro for scheduling and dispatching.",
+        "Client: We're migrating from Housecall Pro to ServiceTitan."
+      ],
+      "reason": "Integrations or constraints"
+    },
+    {
+      "field": "after_hours_flow_summary",
+      "old_value": "We also have weekend availability for emergencies only. Agent: Got it. What services do you provide? Client: AC installation and repair, furnace installation and repair, heat pump systems, ductwork installation and cleaning, air quality testing, thermostat installation including smart thermostats, refrigerant recharge, and seasonal tune-ups for both heating and cooling. After-hours emergency handling? Client: Collect their name, phone, and address immediately. Then call our emergency dispatch li",
+      "new_value": "Non-emergency after hours - still take a message? Client: Yes, same process. But also ask if they want a morning or afternoon callback slot - it helps us schedule. Agent: During office hours - still 303-555-0100, 25 second timeout?",
+      "reason": "Non-emergency after hours — still take a message"
+    },
+    {
+      "field": "office_hours_flow_summary",
+      "old_value": "Agent: Business hours routing? Client: Try to connect to our front desk at 303-555-0100. If no one picks up in 25 seconds, take the message and tell them we'll call back within an hour. Agent: Any software or constraints?",
+      "new_value": "Agent: During office hours - still 303-555-0100, 25 second timeout? Client: Yes, but we hired a dedicated dispatcher named Mike. If the main line doesn't pick up, the fallback message should mention that Mike or another team member will return their call promptly. Agent: Got it.",
+      "reason": "Agent: During office hours — still 303-555-0100, 25 second timeout"
+    },
+    {
+      "field": "questions_or_unknowns",
+      "old_value": [
+        "Office address not provided.",
+        "Call transfer timeout not specified.",
+        "Failure / no-answer message not specified."
+      ],
+      "new_value": [
+        "Office address not provided.",
+        "Call transfer timeout not specified.",
+        "Failure / no-answer message not specified.",
+        "haven't finalized the pricing or details yet.",
+        "pending."
+      ],
+      "reason": "Updated during onboarding."
+    },
+    {
+      "field": "notes",
+      "old_value": "Important: never tell a caller what the repair will cost",
+      "new_value": "Oh, and \"frozen pipes due to heating failure\" should be an emergency too.",
+      "reason": "Oh, and \"frozen pipes due to heating failure\" should be an emergency too"
+    }
+  ]
+}

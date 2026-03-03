@@ -1,0 +1,91 @@
+{
+  "name": "Clara – Onboarding-to-V2 Pipeline",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "start-node",
+      "name": "Start",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [200, 300]
+    },
+    {
+      "parameters": {
+        "mode": "list",
+        "jsonOutput": "={{ JSON.stringify(require('fs').readdirSync('transcripts').filter(f => f.endsWith('_onboarding.txt')).map(f => ({ file: f }))) }}",
+        "options": {}
+      },
+      "id": "list-onboarding-transcripts",
+      "name": "List Onboarding Transcripts",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 2,
+      "position": [420, 300],
+      "notes": "Scans transcripts/ directory for *_onboarding.txt files"
+    },
+    {
+      "parameters": {
+        "command": "node scripts/runOnboardingPipeline.js \"transcripts/{{ $json.file }}\""
+      },
+      "id": "run-onboarding-pipeline",
+      "name": "Run Onboarding Pipeline",
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1,
+      "position": [660, 300],
+      "notes": "Loads v1 memo → extracts onboarding updates → patches → generates v2 spec + changelog"
+    },
+    {
+      "parameters": {
+        "command": "node scripts/taskTracker.js scan"
+      },
+      "id": "update-tracker-onboarding",
+      "name": "Update Task Tracker",
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1,
+      "position": [900, 300],
+      "notes": "Re-scans account outputs and updates task_tracker.json"
+    },
+    {
+      "parameters": {
+        "functionCode": "const fs = require('fs');\nconst accounts = fs.readdirSync('outputs/accounts');\nconst results = accounts.map(id => {\n  const cl = `changelog/${id}.json`;\n  if (fs.existsSync(cl)) {\n    const data = JSON.parse(fs.readFileSync(cl, 'utf-8'));\n    return { account: id, changes: data.total_changes, status: 'complete' };\n  }\n  return { account: id, changes: 0, status: 'no_changelog' };\n});\nreturn results.map(r => ({ json: r }));"
+      },
+      "id": "changelog-summary",
+      "name": "Changelog Summary",
+      "type": "n8n-nodes-base.function",
+      "typeVersion": 1,
+      "position": [1140, 300],
+      "notes": "Reads all changelogs and produces a summary of changes per account"
+    }
+  ],
+  "connections": {
+    "Start": {
+      "main": [
+        [{ "node": "List Onboarding Transcripts", "type": "main", "index": 0 }]
+      ]
+    },
+    "List Onboarding Transcripts": {
+      "main": [
+        [{ "node": "Run Onboarding Pipeline", "type": "main", "index": 0 }]
+      ]
+    },
+    "Run Onboarding Pipeline": {
+      "main": [
+        [{ "node": "Update Task Tracker", "type": "main", "index": 0 }]
+      ]
+    },
+    "Update Task Tracker": {
+      "main": [
+        [{ "node": "Changelog Summary", "type": "main", "index": 0 }]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "meta": {
+    "templateId": "clara-onboarding-to-v2"
+  },
+  "tags": [
+    { "name": "clara" },
+    { "name": "pipeline-b" }
+  ]
+}

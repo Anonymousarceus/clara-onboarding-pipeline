@@ -1,0 +1,85 @@
+{
+  "account_id": "bright_spark_electrical",
+  "company_name": "Bright Spark Electrical",
+  "business_hours": {
+    "days": [
+      "monday",
+      "tuesday",
+      "wednesday",
+      "thursday",
+      "friday"
+    ],
+    "start": "7AM",
+    "end": "4PM",
+    "timezone": "MOUNTAIN"
+  },
+  "office_address": null,
+  "services_supported": [
+    "a wide range - panel upgrades",
+    "circuit breaker replacement",
+    "whole-house rewiring",
+    "EV charger installation",
+    "lighting installation",
+    "outlet",
+    "switch work",
+    "ceiling fan installation",
+    "generator installation too",
+    "Electrical"
+  ],
+  "emergency_definition": [
+    "a total power outage at someone's home",
+    "sparking outlets or wiring",
+    "burning smell from electrical panels",
+    "exposed live wires",
+    "if it's an emergency",
+    "we want the agent to collect the caller's name",
+    "callback number",
+    "try one more time. If still no answer",
+    "tell the caller we've logged their emergency",
+    "someone will call back within 30 minutes.\n\nAgent: Got it - 20 second timeout",
+    "1 retry",
+    "number",
+    "what's the call routing?\n\nClient: During business hours",
+    "after the greeting",
+    "finding out what they need",
+    "try to transfer to our office line at 480-555-0100. If nobody picks up after 20 seconds",
+    "take a message",
+    "integrations",
+    "constraints?\n\nClient: We use FieldEdge for our dispatching",
+    "customer management. Don't worry about integrating with it right now",
+    "but keep it in mind for later. Also",
+    "Fire"
+  ],
+  "emergency_routing_rules": [
+    "what should happen when an emergency call comes in after hours?",
+    "If still no answer, tell the caller we've logged their emergency and someone will call back within 30 minutes.",
+    "try to reach our on-call electrician.",
+    "The on-call number is 480-555-0199."
+  ],
+  "non_emergency_routing_rules": [
+    "What about non-emergency calls after hours?",
+    "Client: After hours, if it's an emergency, we want the agent to collect the caller's name, callback number, and address.",
+    "If still no answer, tell the caller we've logged their emergency and someone will call back within 30 minutes.",
+    "Client: Just take a message.",
+    "Let them know we'll call back the next business day.",
+    "If nobody picks up after 20 seconds, take a message and tell them we'll return the call within two hours.",
+    "Client: During business hours, after the greeting and finding out what they need, try to transfer to our office line at 480-555-0100."
+  ],
+  "call_transfer_rules": {
+    "timeout_seconds": 20,
+    "retry_attempts": 1,
+    "failure_message": "we'll call back the next business day",
+    "transfer_number": "480-555-0100",
+    "on_call_number": "480-555-0199"
+  },
+  "integration_constraints": [
+    "Client: We use FieldEdge for our dispatching and customer management.",
+    "Also, never give estimates or pricing over the phone - always tell callers that a technician will provide an on-site estimate."
+  ],
+  "after_hours_flow_summary": "We don't work weekends unless it's an emergency call. Agent: 7 AM to 4 PM Mountain, Monday through Friday. What services does Bright Spark offer? Client: We do a wide range - panel upgrades, circuit breaker replacement, whole-house rewiring, EV charger installation, lighting installation, outlet and switch work, ceiling fan installation, and we also handle commercial tenant improvements for electrical. Now, what would you consider an emergency that should be handled after hours? Client: Emergenc",
+  "office_hours_flow_summary": "Agent: And during business hours, what's the call routing? Client: During business hours, after the greeting and finding out what they need, try to transfer to our office line at 480-555-0100. If nobody picks up after 20 seconds, take a message and tell them we'll return the call within two hours. Agent: Any systems we need to be aware of? Software, integrations, constraints?",
+  "questions_or_unknowns": [
+    "Office address not provided."
+  ],
+  "notes": null
+}
